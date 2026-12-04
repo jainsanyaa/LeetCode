@@ -14,6 +14,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0079-word-search](https://github.com/jainsanyaa/LeetCode/tree/main/0079-word-search/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/jainsanyaa/LeetCode/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/jainsanyaa/LeetCode/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
+| [0090-subsets-ii](https://github.com/jainsanyaa/LeetCode/tree/main/0090-subsets-ii/) | Medium |
 | [0162-find-peak-element](https://github.com/jainsanyaa/LeetCode/tree/main/0162-find-peak-element/) | Medium |
 | [0179-largest-number](https://github.com/jainsanyaa/LeetCode/tree/main/0179-largest-number/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/jainsanyaa/LeetCode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
@@ -188,6 +189,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0078-subsets](https://github.com/jainsanyaa/LeetCode/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/jainsanyaa/LeetCode/tree/main/0079-word-search/) | Medium |
 | [0089-gray-code](https://github.com/jainsanyaa/LeetCode/tree/main/0089-gray-code/) | Medium |
+| [0090-subsets-ii](https://github.com/jainsanyaa/LeetCode/tree/main/0090-subsets-ii/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -228,6 +230,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0078-subsets](https://github.com/jainsanyaa/LeetCode/tree/main/0078-subsets/) | Medium |
 | [0089-gray-code](https://github.com/jainsanyaa/LeetCode/tree/main/0089-gray-code/) | Medium |
+| [0090-subsets-ii](https://github.com/jainsanyaa/LeetCode/tree/main/0090-subsets-ii/) | Medium |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/jainsanyaa/LeetCode/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 ## Geometry
 | Problem Name | Difficulty |
